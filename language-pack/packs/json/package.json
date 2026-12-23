@@ -1,0 +1,24 @@
+{
+  "id": "json",
+  "name": "JSON",
+  "extensions": [
+    "json",
+    "jsonc",
+    "code-workspace"
+  ],
+  "filenames": [
+    ".prettierrc",
+    ".babelrc",
+    ".eslintrc",
+    "composer.lock"
+  ],
+  "languageServer": {
+    "name": "JSON LS",
+    "command": "vscode-json-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "json",
+    "install": "npm install -g vscode-langservers-extracted"
+  }
+}

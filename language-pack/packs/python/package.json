@@ -1,0 +1,25 @@
+{
+  "id": "python",
+  "name": "Python",
+  "extensions": [
+    "py",
+    "pyi",
+    "pyw"
+  ],
+  "filenames": [
+    "SConstruct",
+    "SConscript"
+  ],
+  "comments": {
+    "line": "#"
+  },
+  "languageServer": {
+    "name": "Pyright",
+    "command": "pyright-langserver",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "python",
+    "install": "npm install -g pyright"
+  }
+}

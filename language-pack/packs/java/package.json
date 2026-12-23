@@ -1,0 +1,21 @@
+{
+  "id": "java",
+  "name": "Java",
+  "extensions": [
+    "java"
+  ],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "JDT LS",
+    "command": "jdtls",
+    "args": [],
+    "languageId": "java",
+    "install": "скачайте Eclipse JDT LS (github.com/eclipse-jdtls/eclipse.jdt.ls), нужен Java 21+; добавьте папку bin в PATH"
+  }
+}

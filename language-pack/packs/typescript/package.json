@@ -1,0 +1,25 @@
+{
+  "id": "typescript",
+  "name": "TypeScript",
+  "extensions": [
+    "ts",
+    "mts",
+    "cts"
+  ],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "TypeScript LS",
+    "command": "typescript-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "typescript",
+    "install": "npm install -g typescript typescript-language-server"
+  }
+}

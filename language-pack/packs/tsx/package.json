@@ -1,0 +1,23 @@
+{
+  "id": "tsx",
+  "name": "TypeScript JSX",
+  "extensions": [
+    "tsx"
+  ],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "TypeScript LS",
+    "command": "typescript-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "typescriptreact",
+    "install": "npm install -g typescript typescript-language-server"
+  }
+}

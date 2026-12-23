@@ -1,0 +1,23 @@
+{
+  "id": "yaml",
+  "name": "YAML",
+  "extensions": [
+    "yml",
+    "yaml"
+  ],
+  "filenames": [
+    ".clang-format"
+  ],
+  "comments": {
+    "line": "#"
+  },
+  "languageServer": {
+    "name": "YAML LS",
+    "command": "yaml-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "yaml",
+    "install": "npm install -g yaml-language-server"
+  }
+}

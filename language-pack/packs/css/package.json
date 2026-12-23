@@ -1,0 +1,24 @@
+{
+  "id": "css",
+  "name": "CSS",
+  "extensions": [
+    "css",
+    "scss",
+    "less"
+  ],
+  "comments": {
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "CSS LS",
+    "command": "vscode-css-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "css",
+    "install": "npm install -g vscode-langservers-extracted"
+  }
+}

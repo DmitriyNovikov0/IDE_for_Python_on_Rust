@@ -1,0 +1,23 @@
+{
+  "id": "toml",
+  "name": "TOML",
+  "extensions": [
+    "toml"
+  ],
+  "filenames": [
+    "Cargo.lock"
+  ],
+  "comments": {
+    "line": "#"
+  },
+  "languageServer": {
+    "name": "Taplo",
+    "command": "taplo",
+    "args": [
+      "lsp",
+      "stdio"
+    ],
+    "languageId": "toml",
+    "install": "cargo install taplo-cli --features lsp"
+  }
+}

@@ -1,0 +1,7 @@
+[package]
+name = "plugin-api"
+version = "0.1.0"
+edition = "2021"
+description = "C ABI shared by rust-ide plugins and the host"
+license = "MIT"
+publish = false

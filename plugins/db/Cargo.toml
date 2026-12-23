@@ -1,0 +1,21 @@
+[package]
+name = "db"
+version = "0.1.0"
+edition = "2021"
+description = "Database drivers (MySQL/MariaDB, PostgreSQL, SQLite), loaded by the editor on demand"
+license = "MIT"
+publish = false
+
+[lib]
+name = "db"
+crate-type = ["cdylib"]
+
+[dependencies]
+plugin-api = { path = "../../plugin-api" }
+serde_json = "=1.0.150"
+mysql = { version = "=28.0.4", default-features = false, features = ["minimal-rust", "rustls-tls-ring"] }
+postgres = "=0.19.15"
+# SSL for PostgreSQL, as `sslmode=prefer` (what psql and DBeaver do).
+tokio-postgres-rustls = { version = "=0.14.0", default-features = false, features = ["ring"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rusqlite = { version = "=0.44.0", features = ["bundled"] }

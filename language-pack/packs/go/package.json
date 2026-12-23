@@ -1,0 +1,22 @@
+{
+  "id": "go",
+  "name": "Go",
+  "extensions": [
+    "go"
+  ],
+  "filenames": [],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "gopls",
+    "command": "gopls",
+    "args": [],
+    "languageId": "go",
+    "install": "go install golang.org/x/tools/gopls@latest"
+  }
+}

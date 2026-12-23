@@ -1,0 +1,30 @@
+{
+  "id": "cpp",
+  "name": "C++",
+  "extensions": [
+    "cpp",
+    "cc",
+    "cxx",
+    "c++",
+    "hpp",
+    "hh",
+    "hxx",
+    "h++",
+    "ipp",
+    "inl"
+  ],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "clangd",
+    "command": "clangd",
+    "args": [],
+    "languageId": "cpp",
+    "install": "установите LLVM (winget install LLVM.LLVM) или clangd с clangd.llvm.org"
+  }
+}

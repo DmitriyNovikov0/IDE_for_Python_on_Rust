@@ -1,0 +1,22 @@
+{
+  "id": "c",
+  "name": "C",
+  "extensions": [
+    "c",
+    "h"
+  ],
+  "comments": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "languageServer": {
+    "name": "clangd",
+    "command": "clangd",
+    "args": [],
+    "languageId": "c",
+    "install": "установите LLVM (winget install LLVM.LLVM) или clangd с clangd.llvm.org"
+  }
+}

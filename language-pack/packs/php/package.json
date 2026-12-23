@@ -1,0 +1,12 @@
+{
+  "id": "php",
+  "name": "PHP",
+  "extensions": [
+    "php",
+    "phtml"
+  ],
+  "comments": {
+    "line": "//",
+    "block": ["/*", "*/"]
+  }
+}

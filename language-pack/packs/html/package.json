@@ -1,0 +1,26 @@
+{
+  "id": "html",
+  "name": "HTML",
+  "extensions": [
+    "html",
+    "htm",
+    "xhtml",
+    "vue",
+    "svelte"
+  ],
+  "comments": {
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "languageServer": {
+    "name": "HTML LS",
+    "command": "vscode-html-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "languageId": "html",
+    "install": "npm install -g vscode-langservers-extracted"
+  }
+}

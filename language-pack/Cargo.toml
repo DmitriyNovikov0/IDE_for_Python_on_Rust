@@ -1,0 +1,61 @@
+# One grammar library per language package. Build one language at a time:
+#   cargo build --release --features python
+# `build-languages.ps1` builds every language and fills `languages\`.
+#
+# Kept out of the main workspace: grammars are large C sources and the IDE
+# does not link them; it loads the built library at run time.
+[package]
+name = "language-pack"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+python = ["dep:tree-sitter-python"]
+javascript = ["dep:tree-sitter-javascript"]
+json = ["dep:tree-sitter-json"]
+typescript = ["dep:tree-sitter-typescript"]
+tsx = ["dep:tree-sitter-typescript"]
+html = ["dep:tree-sitter-html"]
+css = ["dep:tree-sitter-css"]
+rust = ["dep:tree-sitter-rust"]
+go = ["dep:tree-sitter-go"]
+yaml = ["dep:tree-sitter-yaml"]
+toml = ["dep:tree-sitter-toml-ng"]
+markdown = ["dep:tree-sitter-md"]
+sql = ["dep:tree-sitter-sequel"]
+bash = ["dep:tree-sitter-bash"]
+c = ["dep:tree-sitter-c"]
+cpp = ["dep:tree-sitter-cpp"]
+java = ["dep:tree-sitter-java"]
+php = ["dep:tree-sitter-php"]
+
+[dependencies]
+tree-sitter-language = "=0.1.9"
+tree-sitter-python = { version = "=0.25.0", optional = true }
+# Viewing PHP files: colors only, no language server.
+tree-sitter-php = { version = "=0.23.11", optional = true }
+tree-sitter-javascript = { version = "=0.25.0", optional = true }
+tree-sitter-json = { version = "=0.24.8", optional = true }
+tree-sitter-typescript = { version = "=0.23.2", optional = true }
+tree-sitter-html = { version = "=0.23.2", optional = true }
+tree-sitter-css = { version = "=0.25.0", optional = true }
+tree-sitter-rust = { version = "=0.24.2", optional = true }
+tree-sitter-go = { version = "=0.25.0", optional = true }
+tree-sitter-yaml = { version = "=0.7.2", optional = true }
+tree-sitter-toml-ng = { version = "=0.7.0", optional = true }
+tree-sitter-md = { version = "=0.5.4", optional = true }
+tree-sitter-sequel = { version = "=0.3.13", optional = true }
+tree-sitter-bash = { version = "=0.25.1", optional = true }
+tree-sitter-c = { version = "=0.24.2", optional = true }
+tree-sitter-cpp = { version = "=0.23.4", optional = true }
+tree-sitter-java = { version = "=0.23.5", optional = true }
+
+[profile.release]
+opt-level = "s"
+strip = true

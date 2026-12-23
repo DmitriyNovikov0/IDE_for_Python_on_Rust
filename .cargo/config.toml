@@ -1,0 +1,5 @@
+# The C runtime is linked into rust-ide.exe and the modules, so the
+# program runs on a Windows without the Visual C++ Redistributable
+# (the ready archive in GitHub Releases is meant for such computers).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

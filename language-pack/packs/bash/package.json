@@ -1,0 +1,27 @@
+{
+  "id": "bash",
+  "name": "Bash",
+  "extensions": [
+    "sh",
+    "bash",
+    "zsh"
+  ],
+  "filenames": [
+    ".bashrc",
+    ".bash_profile",
+    ".zshrc",
+    ".profile"
+  ],
+  "comments": {
+    "line": "#"
+  },
+  "languageServer": {
+    "name": "Bash LS",
+    "command": "bash-language-server",
+    "args": [
+      "start"
+    ],
+    "languageId": "shellscript",
+    "install": "npm install -g bash-language-server"
+  }
+}
